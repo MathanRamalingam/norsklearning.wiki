@@ -3,29 +3,22 @@ Personal pronouns
 
 Personal pronouns have subject, object and reflexive form.
 
-Subject form is used when a pronoun is the subject in a sentence.
+Subject form is used when a pronoun is the subject in a sentence
 
  
+| Subjektform | Subjectform  |
+| --- |  ---|
+| jeg |  I | 
+| du  |  you | 
+| han |  he | 
+| hun | she |
+| den (masculine, feminine) | it |
+| det (neuter) | It |
+|vi | we |
+|dere | you |
+|de | they |
 
-|     Subjektform         |          Subject form      |
-|------------------------ |  --------------------------|
-|       jeg               |              I             | 
-|       du                |               you          | 
-|      han                |                he          | 
-|
-|hun                she
-|
-|den (masculine, feminine).  it
-|
-|det (neuter)                  It
-|
-|vi                 we
-|
-|dere               you
-|
-|de                 they
-|--------------------------------------
- 
+
 examples:
 Jeg liker å se på TV.
 
