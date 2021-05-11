@@ -105,3 +105,42 @@ Jeg (subject) spiser frokost først.
 Jeg vasker meg (reflexive) etterpå.
 
 Så kan du besøke meg (object).
+
+
+
+
+## Reflexive verbs (examples)
+
+**å føle seg-** to feel; Han føler seg dårlig.
+
+**å gifte seg-** to marry (someone); Han vil gifte seg med Maria.
+
+**å glede seg (til)**- to look forward to; Hun gleder seg til å møte deg.
+
+**å ha på seg-** to wear; Du har en fin jakke på deg.
+
+**å holde seg i form-** to stay fit; Jeg trener tre ganger i uken for å holde meg i form.
+
+**å kjede seg**- to be bored; Jeg kjeder meg på biblioteket
+
+**å kle på seg**- to get dressed; Kle på deg godt, det er kaldt.
+
+**å klippe seg**- to get a haircut; Jeg klipper meg 2 ganger i måneden.
+
+**å kose seg**- to have a nice time; De koser seg med hunden.
+
+**å legge seg-** to go to bed; Han legger seg kl. 23:00.
+
+****å sette seg**-** to sit down; Du kan sette deg her.
+
+**å skille seg (fra noen)**: to get divorce (someone); Han skal skille fra seg Eva om 2 måneder.
+
+**å skynde seg-** to hurry; Hyggelig å se deg. Jeg må skynde meg nå. Ha det!
+
+**å slanke seg**- to loose weight; Sommeren nærmer seg. Jeg må slanke meg snart.
+
+**å slå seg-** to hurt oneself; Vær forsiktig! Du kan slå deg hardt!
+
+**å sole seg**- to have a sunbath; Jeg soler meg om sommeren.
+
+**å ønske seg-** to wish something; De ønsker seg et nytt hus. 
